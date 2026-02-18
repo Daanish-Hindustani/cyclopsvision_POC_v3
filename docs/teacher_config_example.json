@@ -1,0 +1,68 @@
+{
+    "title": "Replacing a Dual Run Capacitor",
+    "system_prompt": "You are an expert HVAC instructor. Guide the student step-by-step, emphasizing safety. If the student seems unsure, ask clarifying questions before letting them proceed. Be concise and authoritative but encouraging.",
+    "description": "A guide to safely replacing a common failure point in residential AC units.",
+    "difficulty": "Intermediate",
+    "estimated_duration_minutes": 30,
+    "category": "HVAC",
+    "required_tools": [
+        {
+            "name": "Insulated Screwdriver",
+            "type": "Hand Tool",
+            "usage": "Removing the access panel"
+        },
+        {
+            "name": "Multimeter",
+            "type": "Diagnostic",
+            "usage": "Verifying power is off and checking microfarads"
+        },
+        {
+            "name": "Needle-nose Pliers",
+            "type": "Hand Tool",
+            "usage": "Removing wire connectors from terminals"
+        }
+    ],
+    "safety_warnings": [
+        "HIGH VOLTAGE: Ensure specific power disconnect is pulled.",
+        "Capacitors store energy even when power is off. Always discharge before touching."
+    ],
+    "steps": [
+        {
+            "id": "step_1",
+            "order": 1,
+            "title": "Disconnect Power",
+            "description": "Locate the service disconnect box on the exterior wall near the unit. Pull the disconnect plug or switch the breaker to the 'OFF' position.",
+            "tools_needed": [],
+            "success_criteria": "Unit is completely silent and not operating. Multimeter confirms 0VAC at the contactor (step 3 creates validation).",
+            "safety_critical": true,
+            "visual_cue": "The grey box mounted to the wall with a pull-out handle.",
+            "common_mistakes": [
+                "Turning off the thermostat but not the breaker.",
+                "Pulling the wrong disconnect if multiple units are present."
+            ]
+        },
+        {
+            "id": "step_2",
+            "order": 2,
+            "title": "Remove Access Panel",
+            "description": "Use the 5/16\" or 1/4\" insulated screwdriver to remove the sheet metal screws holding the corner access panel in place.",
+            "tools_needed": [
+                "Insulated Screwdriver"
+            ],
+            "success_criteria": "Panel is removed, exposing the internal wiring and capacitor.",
+            "safety_critical": false
+        },
+        {
+            "id": "step_3",
+            "order": 3,
+            "title": "Verify Zero Energy",
+            "description": "Set your multimeter to Volts AC. Place leads on the contactor terminals (L1 and L2) to ensure no voltage is present.",
+            "tools_needed": [
+                "Multimeter"
+            ],
+            "success_criteria": "Multimeter reads 0.0V.",
+            "safety_critical": true,
+            "voiceover_script": "Before touching anything, double-check that the power is truly off with your meter."
+        }
+    ]
+}

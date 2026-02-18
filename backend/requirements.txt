@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+openai
+opencv-python-headless
+python-dotenv
+pydantic
+requests
